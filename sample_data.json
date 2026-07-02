@@ -1,0 +1,75 @@
+[
+  {
+    "business_name": "Al Noor Dental Clinic",
+    "area": "Al Majaz, Sharjah",
+    "hero_headline": "Gentle, modern dental care in the heart of Al Majaz",
+    "hero_subtext": "A calm, family-friendly clinic offering everyday dental care — from check-ups and cleaning to fillings and orthodontic consultations. Book in minutes on WhatsApp.",
+    "about_text": "Al Noor Dental Clinic has been part of the Al Majaz community for years, welcoming families from across Sharjah. Our team focuses on comfortable, unhurried appointments, clear explanations at every step, and a clinic environment designed to put you at ease. We speak English and Arabic, and same-week appointments are usually available.",
+    "services": [
+      { "name": "Check-ups & Cleaning", "description": "Routine examinations and professional cleaning to keep your teeth and gums healthy." },
+      { "name": "Fillings & Restorations", "description": "Tooth-coloured fillings and restorative care for damaged or decayed teeth." },
+      { "name": "Orthodontic Consultations", "description": "Assessments and advice on braces and aligners for children and adults." },
+      { "name": "Children's Dentistry", "description": "Friendly, patient care for young visitors, from first check-ups onwards." },
+      { "name": "Gum Care", "description": "Assessment and treatment plans for gum health and periodontal maintenance." },
+      { "name": "Emergency Appointments", "description": "Same-day slots for toothache, chips, and other urgent dental concerns." }
+    ],
+    "reviews": [
+      { "author": "Fatima A.", "rating": 5, "text": "Very welcoming clinic. The dentist explained everything clearly and the appointment started on time." },
+      { "author": "Mohammed R.", "rating": 5, "text": "Booked on WhatsApp and got a slot the next day. Clean clinic and friendly staff." },
+      { "author": "Priya S.", "rating": 4, "text": "Took my daughter for her first check-up — the team was so patient with her. Easy parking nearby too." }
+    ],
+    "rating": 4.7,
+    "review_count": 132,
+    "phone": "+971 6 555 1234",
+    "whatsapp": "97165551234",
+    "address": "Office 204, Al Majaz Tower, Corniche Street, Al Majaz 2, Sharjah, UAE",
+    "lat": 25.3266,
+    "lng": 55.3853,
+    "hours": [
+      { "day": "Saturday – Thursday", "time": "9:00 AM – 9:00 PM" },
+      { "day": "Friday", "time": "2:00 PM – 9:00 PM" }
+    ],
+    "photos": [
+      "https://picsum.photos/seed/clinic-hero/900/1100",
+      "https://picsum.photos/seed/clinic-interior/1200/900",
+      "https://picsum.photos/seed/clinic-room/800/800",
+      "https://picsum.photos/seed/clinic-desk/800/800"
+    ],
+    "year_established": 2011,
+    "cta_label": "Book Appointment"
+  },
+  {
+    "business_name": "Rose & Sand Beauty Lounge",
+    "area": "Al Khan, Sharjah",
+    "hero_headline": "Hair, beauty & self-care, done beautifully",
+    "hero_subtext": "A warm, welcoming ladies' salon in Al Khan for hair, nails, skin and more. Message us on WhatsApp and we'll find a time that suits you.",
+    "about_text": "Rose & Sand Beauty Lounge is a cosy neighbourhood salon in Al Khan, built around unhurried appointments and honest advice. Whether it's a quick blow-dry before an event or a full self-care afternoon, our team takes the time to understand exactly what you want before we begin.",
+    "services": [
+      { "name": "Hair Styling & Blow-dry", "description": "Cuts, styling and blow-dries tailored to your hair type and the occasion." },
+      { "name": "Colour & Highlights", "description": "Full colour, balayage and highlights with a consultation before every appointment." },
+      { "name": "Manicure & Pedicure", "description": "Classic and gel options in a relaxed, comfortable setting." },
+      { "name": "Facials & Skincare", "description": "Cleansing and hydrating facials suited to your skin's needs." },
+      { "name": "Henna & Occasions", "description": "Traditional and modern henna designs for weddings, Eid and special days." },
+      { "name": "Waxing & Threading", "description": "Quick, careful hair-removal services with experienced staff." }
+    ],
+    "reviews": [
+      { "author": "Aisha K.", "rating": 5, "text": "My favourite salon in Sharjah. They always listen to what I actually want and the results show it." },
+      { "author": "Mariam H.", "rating": 5, "text": "Lovely atmosphere and very clean. Booked over WhatsApp and was seen right on time." },
+      { "author": "Lena T.", "rating": 4, "text": "Great gel manicure that lasted three weeks. Will definitely be coming back." }
+    ],
+    "rating": 4.8,
+    "review_count": 86,
+    "phone": "+971 6 555 7890",
+    "whatsapp": "97165557890",
+    "address": "Shop 12, Al Khan Corniche Road, Al Khan, Sharjah, UAE",
+    "lat": 25.3405,
+    "lng": 55.3735,
+    "hours": [
+      { "day": "Saturday – Thursday", "time": "10:00 AM – 10:00 PM" },
+      { "day": "Friday", "time": "3:00 PM – 10:00 PM" }
+    ],
+    "photos": [],
+    "year_established": null,
+    "cta_label": "Book Now"
+  }
+]

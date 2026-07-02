@@ -1,0 +1,242 @@
+{# ============================================================================
+   TEMPLATE B — salon.html.j2 — "Warm Editorial"
+   Static single-page landing template, rendered by Jinja2 (Python).
+   Stack: Tailwind (CDN) + AOS + Lucide inline SVG + Google Fonts.
+   NOTE: Tailwind via CDN is fine for cold-outreach previews; compile to a
+   static stylesheet later for production speed.
+   Register: magazine-editorial, confident, WhatsApp booking prominent.
+   ========================================================================== #}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{{ business_name }} — {{ area }}</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: "#F6EFE7",
+          espresso: "#241C18",
+          terracotta: "#C06A4C",
+          blush: "#E9C7B8",
+          gold: "#B08954"
+        },
+        fontFamily: {
+          cormorant: ['"Cormorant Garamond"', "serif"],
+          figtree: ['"Figtree"', "sans-serif"]
+        }
+      }
+    }
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+</style>
+</head>
+<body>
+{% set wa_link = "https://wa.me/" ~ whatsapp ~ "?text=Hi%20" ~ (business_name | urlencode) ~ "%2C%20I%27d%20like%20to%20book" %}
+
+<div class="bg-cream text-espresso font-figtree font-light pb-20 sm:pb-0">
+
+  <!-- ========== 1. Nav ========== -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-cream/80 border-b border-espresso/10">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#" class="font-cormorant text-2xl font-semibold tracking-wide">{{ business_name }}</a>
+      <a href="{{ wa_link }}"
+         class="hidden sm:inline-flex items-center gap-2 px-5 py-2 rounded-full text-sm font-medium bg-terracotta text-cream hover:opacity-90 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+        Book on WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Mobile sticky bottom CTA bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-cream/95 backdrop-blur border-t border-espresso/10 px-5 py-3">
+    <a href="{{ wa_link }}"
+       class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full text-sm font-medium bg-terracotta text-cream">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      Book on WhatsApp
+    </a>
+  </div>
+
+  <!-- ========== 2. Hero (warm full-bleed) ========== -->
+  <section class="relative overflow-hidden">
+    {% if photos %}
+    <img src="{{ photos[0] }}" alt="{{ business_name }}"
+         class="absolute inset-0 w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-b from-espresso/60 via-espresso/45 to-espresso/70"></div>
+    {% else %}
+    <div class="absolute inset-0 bg-gradient-to-br from-cream via-blush to-blush/60"></div>
+    {% endif %}
+    <div class="relative max-w-6xl mx-auto px-5 py-28 md:py-40 text-center {{ 'text-cream' if photos else 'text-espresso' }}"
+         data-aos="fade-up">
+      <p class="uppercase tracking-[0.3em] text-xs {{ 'text-cream/80' if photos else 'text-terracotta' }}">{{ area }}</p>
+      <h1 class="mt-5 font-cormorant text-5xl md:text-7xl font-semibold leading-[1.05]">{{ business_name }}</h1>
+      <p class="mt-4 font-cormorant text-2xl md:text-3xl {{ 'text-cream/90' if photos else 'text-espresso/80' }}">{{ hero_headline }}</p>
+      <p class="mt-5 max-w-xl mx-auto text-base md:text-lg {{ 'text-cream/80' if photos else 'text-espresso/70' }}">{{ hero_subtext }}</p>
+      <p class="mt-6 text-sm tracking-wide {{ 'text-cream/80' if photos else 'text-espresso/60' }}">
+        <span class="{{ 'text-gold' if not photos else '' }}">★</span> {{ rating }} · {{ area }}
+      </p>
+      <div class="mt-9 flex flex-wrap justify-center gap-3">
+        <a href="{{ wa_link }}"
+           class="inline-flex items-center gap-2 px-7 py-3 rounded-full font-medium bg-terracotta text-cream hover:opacity-90 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          Book on WhatsApp
+        </a>
+        <a href="#services"
+           class="inline-flex items-center px-7 py-3 rounded-full font-medium border {{ 'border-cream/50 text-cream hover:bg-cream/10' if photos else 'border-espresso/30 text-espresso hover:bg-espresso/5' }} transition">
+          View Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 3. Services ("menu", editorial list) ========== -->
+  {% if services %}
+  <section id="services" class="max-w-6xl mx-auto px-5 py-24 md:py-32">
+    <div class="text-center" data-aos="fade-up">
+      <p class="uppercase tracking-[0.3em] text-xs text-terracotta">The menu</p>
+      <h2 class="mt-4 font-cormorant text-4xl md:text-5xl font-semibold">Services</h2>
+    </div>
+    <div class="mt-14 grid md:grid-cols-2 gap-x-16" data-aos="fade-up" data-aos-delay="80">
+      {% for service in services %}
+      <div class="py-6 border-b border-espresso/10">
+        <div class="flex items-baseline gap-4">
+          <h3 class="font-cormorant text-2xl font-semibold whitespace-nowrap">{{ service.name }}</h3>
+          <span class="flex-1 border-b border-dotted border-espresso/25 translate-y-[-4px]"></span>
+        </div>
+        <p class="mt-2 text-sm text-espresso/70 leading-relaxed">{{ service.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ========== 4. Gallery / pull-quote fallback ========== -->
+  {% if photos %}
+  <section class="max-w-6xl mx-auto px-5 pb-24 md:pb-32" data-aos="fade-up">
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+      {% for photo in photos %}
+      <img src="{{ photo }}" alt="{{ business_name }} — photo {{ loop.index }}"
+           class="rounded-xl object-cover aspect-square w-full"
+           data-aos="fade-up" data-aos-delay="{{ (loop.index0 % 3) * 80 }}" />
+      {% endfor %}
+    </div>
+  </section>
+  {% else %}
+  {% if reviews %}
+  {% set top_review = reviews | sort(attribute="rating", reverse=true) | first %}
+  <section class="bg-terracotta text-cream" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-5 py-24 md:py-32 text-center">
+      <span class="font-cormorant text-7xl leading-none text-cream/60">&ldquo;</span>
+      <blockquote class="font-cormorant text-3xl md:text-4xl font-medium leading-snug max-w-3xl mx-auto">
+        {{ top_review.text }}
+      </blockquote>
+      <p class="mt-6 text-cream/80 text-sm tracking-wide">— {{ top_review.author }}</p>
+      <p class="mt-10 uppercase tracking-[0.3em] text-xs text-cream/70">
+        ★ {{ rating }} from {{ review_count }} guests
+      </p>
+    </div>
+  </section>
+  {% endif %}
+  {% endif %}
+
+  <!-- ========== 5. About ========== -->
+  <section class="max-w-6xl mx-auto px-5 py-24 md:py-32">
+    <div class="max-w-2xl mx-auto text-center" data-aos="fade-up">
+      <p class="uppercase tracking-[0.3em] text-xs text-terracotta">Our story</p>
+      <h2 class="mt-4 font-cormorant text-4xl md:text-5xl font-semibold">About {{ business_name }}</h2>
+      <p class="mt-7 text-espresso/75 text-lg leading-relaxed">{{ about_text }}</p>
+      {% if year_established %}
+      <p class="mt-6 text-sm text-gold tracking-wide">Welcoming guests since {{ year_established }}</p>
+      {% endif %}
+    </div>
+  </section>
+
+  <!-- ========== 6. Reviews (editorial quotes) ========== -->
+  {% if reviews %}
+  <section class="bg-blush/30 border-y border-espresso/10">
+    <div class="max-w-6xl mx-auto px-5 py-24 md:py-32">
+      <div class="text-center" data-aos="fade-up">
+        <p class="uppercase tracking-[0.3em] text-xs text-terracotta">Kind words</p>
+        <h2 class="mt-4 font-cormorant text-4xl md:text-5xl font-semibold">From our guests</h2>
+      </div>
+      <div class="mt-14 grid md:grid-cols-3 gap-10">
+        {% for review in reviews %}
+        <figure data-aos="fade-up" data-aos-delay="{{ (loop.index0 % 3) * 80 }}">
+          <span class="font-cormorant text-6xl leading-none text-terracotta/50">&ldquo;</span>
+          <blockquote class="mt-1 text-espresso/80 leading-relaxed">{{ review.text }}</blockquote>
+          <figcaption class="mt-4 text-sm text-espresso/60">— {{ review.author }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ========== 7. Location & hours ========== -->
+  <section class="max-w-6xl mx-auto px-5 py-24 md:py-32 grid md:grid-cols-2 gap-12 items-start" data-aos="fade-up">
+    <iframe src="https://www.google.com/maps?q={{ lat }},{{ lng }}&output=embed"
+            class="rounded-xl w-full aspect-video border border-espresso/10"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Map to {{ business_name }}"></iframe>
+    <div>
+      <p class="uppercase tracking-[0.3em] text-xs text-terracotta">Find us</p>
+      <h2 class="mt-4 font-cormorant text-4xl font-semibold">Visit the salon</h2>
+      <p class="mt-4 text-espresso/70">{{ address }}</p>
+      {% if hours %}
+      <ul class="mt-7 divide-y divide-espresso/10 text-sm">
+        {% for entry in hours %}
+        <li class="flex justify-between py-2.5">
+          <span class="text-espresso/60">{{ entry.day }}</span>
+          <span>{{ entry.time }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="{{ wa_link }}"
+           class="inline-flex items-center gap-2 px-6 py-3 rounded-full font-medium bg-terracotta text-cream hover:opacity-90 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          Book on WhatsApp
+        </a>
+        <a href="tel:{{ phone }}"
+           class="inline-flex items-center gap-2 px-6 py-3 rounded-full font-medium border border-espresso/25 text-espresso hover:bg-espresso/5 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          {{ phone }}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 8. Footer ========== -->
+  <footer class="bg-espresso text-cream">
+    <div class="max-w-6xl mx-auto px-5 py-14 text-center">
+      <p class="font-cormorant text-3xl font-semibold">{{ business_name }}</p>
+      <div class="mt-4 text-sm text-cream/70 space-y-1">
+        <p>{{ address }}</p>
+        <p>{{ area }}</p>
+        <p><a href="tel:{{ phone }}" class="hover:text-cream transition">{{ phone }}</a></p>
+      </div>
+      <p class="mt-8 text-xs text-cream/50">© {{ business_name }} · {{ area }}. All rights reserved.</p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true, duration: 600, easing: "ease-out" });
+</script>
+</body>
+</html>
