@@ -13,7 +13,7 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "out"
-TEMPLATES = ["dentist.html.j2", "salon.html.j2"]
+TEMPLATES = sorted(p.name for p in (ROOT / "templates").glob("*.html.j2"))
 
 
 def slugify(text: str) -> str:
