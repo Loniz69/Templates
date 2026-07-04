@@ -1,0 +1,277 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al Noor Dental Clinic — Al Majaz, Sharjah</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Manrope:wght@300;400&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          porcelain: "#FAF8F5",
+          umber: "#2A2724",
+          stone: "#8C857C",
+          mauve: "#B29A94"
+        },
+        fontFamily: {
+          jost: ['"Jost"', "sans-serif"],
+          manrope: ['"Manrope"', "sans-serif"]
+        }
+      }
+    }
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+</style>
+</head>
+<body>
+
+
+<div class="bg-porcelain text-umber font-manrope font-light pb-20 sm:pb-0">
+
+  <!-- ========== 1. Sticky nav ========== -->
+  <header class="h-16 sticky top-0 z-50 backdrop-blur bg-porcelain/85 border-b border-umber/10">
+    <div class="max-w-6xl mx-auto px-5 h-full flex items-center justify-between">
+      <a href="#" class="font-jost text-lg uppercase tracking-[0.25em]">Al Noor Dental Clinic</a>
+      <a href="https://wa.me/97165551234?text=Hi%20Al%20Noor%20Dental%20Clinic%2C%20I%27d%20like%20to%20book"
+         class="hidden sm:inline-flex items-center px-6 py-2 text-xs uppercase tracking-[0.2em] border border-umber/30 hover:border-mauve hover:text-mauve transition">
+        Book on WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Mobile sticky bottom CTA bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-porcelain/95 backdrop-blur border-t border-umber/10 px-5 py-3">
+    <a href="https://wa.me/97165551234?text=Hi%20Al%20Noor%20Dental%20Clinic%2C%20I%27d%20like%20to%20book"
+       class="w-full inline-flex items-center justify-center px-4 py-3.5 text-xs uppercase tracking-[0.2em] border border-umber/40 text-umber">
+      Book on WhatsApp
+    </a>
+  </div>
+
+  <!-- ========== 2. Hero (spacious, thin type, photo below) ========== -->
+  <section class="max-w-6xl mx-auto px-5 pt-24 md:pt-32 pb-16 text-center" data-aos="fade-up">
+    <p class="text-[11px] uppercase tracking-[0.4em] text-mauve">Al Majaz, Sharjah</p>
+    <h1 class="mt-8 font-jost font-light text-4xl md:text-6xl tracking-[0.06em] leading-[1.15] max-w-3xl mx-auto">Gentle, modern dental care in the heart of Al Majaz</h1>
+    <p class="mt-7 text-stone text-base md:text-lg max-w-xl mx-auto leading-relaxed">A calm, family-friendly clinic offering everyday dental care — from check-ups and cleaning to fillings and orthodontic consultations. Book in minutes on WhatsApp.</p>
+    <p class="mt-8 text-[11px] uppercase tracking-[0.35em] text-stone">★ 4.7 · 132 reviews</p>
+    <div class="mt-10 flex flex-wrap justify-center gap-4">
+      <a href="https://wa.me/97165551234?text=Hi%20Al%20Noor%20Dental%20Clinic%2C%20I%27d%20like%20to%20book"
+         class="inline-flex items-center px-8 py-3.5 text-xs uppercase tracking-[0.2em] bg-umber text-porcelain hover:bg-umber/85 transition">
+        Book on WhatsApp
+      </a>
+      <a href="#services"
+         class="inline-flex items-center px-8 py-3.5 text-xs uppercase tracking-[0.2em] border border-umber/30 hover:border-mauve hover:text-mauve transition">
+        View Services
+      </a>
+    </div>
+    
+    <div class="mt-20" data-aos="fade-up" data-aos-delay="120">
+      <img src="https://picsum.photos/seed/clinic-hero/900/1100" alt="Al Noor Dental Clinic"
+           class="object-cover aspect-[21/9] w-full" />
+    </div>
+    
+  </section>
+
+  <!-- ========== 3. Trust strip (whisper-quiet stat line) ========== -->
+  <section class="border-y border-umber/10" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-5 grid grid-cols-2 md:grid-cols-4 gap-8 py-10 text-center">
+      <div>
+        <p class="font-jost text-2xl tracking-wide text-mauve">★ 4.7</p>
+        <p class="text-[10px] uppercase tracking-[0.3em] text-stone mt-2">132 reviews</p>
+      </div>
+      <div>
+        <p class="font-jost text-2xl tracking-wide text-mauve">Al Majaz, Sharjah</p>
+        <p class="text-[10px] uppercase tracking-[0.3em] text-stone mt-2">Location</p>
+      </div>
+      
+      <div>
+        <p class="font-jost text-2xl tracking-wide text-mauve">9:00 AM – 9:00 PM</p>
+        <p class="text-[10px] uppercase tracking-[0.3em] text-stone mt-2">Saturday – Thursday</p>
+      </div>
+      
+      
+      <div>
+        <p class="font-jost text-2xl tracking-wide text-mauve">Since 2011</p>
+        <p class="text-[10px] uppercase tracking-[0.3em] text-stone mt-2">Established</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ========== 4. Services (airy centered list) ========== -->
+  
+  <section id="services" class="max-w-3xl mx-auto px-5 py-28 md:py-36">
+    <div class="text-center" data-aos="fade-up">
+      <p class="text-[11px] uppercase tracking-[0.4em] text-mauve">Services</p>
+      <h2 class="mt-6 font-jost font-light text-3xl md:text-5xl tracking-[0.06em]">The treatments</h2>
+    </div>
+    <div class="mt-16 divide-y divide-umber/10" data-aos="fade-up" data-aos-delay="80">
+      
+      <div class="py-8 text-center">
+        <h3 class="font-jost text-2xl tracking-[0.08em]">Check-ups &amp; Cleaning</h3>
+        <p class="mt-3 text-sm text-stone leading-relaxed max-w-md mx-auto">Routine examinations and professional cleaning to keep your teeth and gums healthy.</p>
+      </div>
+      
+      <div class="py-8 text-center">
+        <h3 class="font-jost text-2xl tracking-[0.08em]">Fillings &amp; Restorations</h3>
+        <p class="mt-3 text-sm text-stone leading-relaxed max-w-md mx-auto">Tooth-coloured fillings and restorative care for damaged or decayed teeth.</p>
+      </div>
+      
+      <div class="py-8 text-center">
+        <h3 class="font-jost text-2xl tracking-[0.08em]">Orthodontic Consultations</h3>
+        <p class="mt-3 text-sm text-stone leading-relaxed max-w-md mx-auto">Assessments and advice on braces and aligners for children and adults.</p>
+      </div>
+      
+      <div class="py-8 text-center">
+        <h3 class="font-jost text-2xl tracking-[0.08em]">Children&#39;s Dentistry</h3>
+        <p class="mt-3 text-sm text-stone leading-relaxed max-w-md mx-auto">Friendly, patient care for young visitors, from first check-ups onwards.</p>
+      </div>
+      
+      <div class="py-8 text-center">
+        <h3 class="font-jost text-2xl tracking-[0.08em]">Gum Care</h3>
+        <p class="mt-3 text-sm text-stone leading-relaxed max-w-md mx-auto">Assessment and treatment plans for gum health and periodontal maintenance.</p>
+      </div>
+      
+      <div class="py-8 text-center">
+        <h3 class="font-jost text-2xl tracking-[0.08em]">Emergency Appointments</h3>
+        <p class="mt-3 text-sm text-stone leading-relaxed max-w-md mx-auto">Same-day slots for toothache, chips, and other urgent dental concerns.</p>
+      </div>
+      
+    </div>
+  </section>
+  
+
+  <!-- ========== 5. About (with gallery-forward photo grid) ========== -->
+  <section class="border-y border-umber/10">
+    <div class="max-w-6xl mx-auto px-5 py-28 md:py-36">
+      <div class="max-w-2xl mx-auto text-center" data-aos="fade-up">
+        <p class="text-[11px] uppercase tracking-[0.4em] text-mauve">About</p>
+        <h2 class="mt-6 font-jost font-light text-3xl md:text-5xl tracking-[0.06em]">Al Noor Dental Clinic</h2>
+        <p class="mt-8 text-stone leading-loose">Al Noor Dental Clinic has been part of the Al Majaz community for years, welcoming families from across Sharjah. Our team focuses on comfortable, unhurried appointments, clear explanations at every step, and a clinic environment designed to put you at ease. We speak English and Arabic, and same-week appointments are usually available.</p>
+        
+        <p class="mt-8 text-[11px] uppercase tracking-[0.35em] text-mauve">Since 2011</p>
+        
+      </div>
+      
+      <div class="mt-20 grid grid-cols-2 md:grid-cols-3 gap-8" data-aos="fade-up" data-aos-delay="120">
+        
+        <img src="https://picsum.photos/seed/clinic-interior/1200/900" alt="Al Noor Dental Clinic — photo 1"
+             class="object-cover aspect-[3/4] w-full"
+             data-aos="fade-up" data-aos-delay="0" />
+        
+        <img src="https://picsum.photos/seed/clinic-room/800/800" alt="Al Noor Dental Clinic — photo 2"
+             class="object-cover aspect-[3/4] w-full"
+             data-aos="fade-up" data-aos-delay="80" />
+        
+        <img src="https://picsum.photos/seed/clinic-desk/800/800" alt="Al Noor Dental Clinic — photo 3"
+             class="object-cover aspect-[3/4] w-full"
+             data-aos="fade-up" data-aos-delay="160" />
+        
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ========== 6. Reviews (quiet single-column quotes) ========== -->
+  
+  <section class="max-w-2xl mx-auto px-5 py-28 md:py-36">
+    <div class="text-center" data-aos="fade-up">
+      <p class="text-[11px] uppercase tracking-[0.4em] text-mauve">Guests</p>
+      <h2 class="mt-6 font-jost font-light text-3xl md:text-5xl tracking-[0.06em]">Kind words</h2>
+    </div>
+    <div class="mt-16 space-y-14 text-center">
+      
+      <figure data-aos="fade-up" data-aos-delay="0">
+        <p class="text-[11px] tracking-[0.4em] text-mauve">★★★★★</p>
+        <blockquote class="mt-5 font-jost text-xl md:text-2xl tracking-wide leading-relaxed">Very welcoming clinic. The dentist explained everything clearly and the appointment started on time.</blockquote>
+        <figcaption class="mt-5 text-[11px] uppercase tracking-[0.3em] text-stone">Fatima A.</figcaption>
+      </figure>
+      
+      <figure data-aos="fade-up" data-aos-delay="80">
+        <p class="text-[11px] tracking-[0.4em] text-mauve">★★★★★</p>
+        <blockquote class="mt-5 font-jost text-xl md:text-2xl tracking-wide leading-relaxed">Booked on WhatsApp and got a slot the next day. Clean clinic and friendly staff.</blockquote>
+        <figcaption class="mt-5 text-[11px] uppercase tracking-[0.3em] text-stone">Mohammed R.</figcaption>
+      </figure>
+      
+      <figure data-aos="fade-up" data-aos-delay="160">
+        <p class="text-[11px] tracking-[0.4em] text-mauve">★★★★</p>
+        <blockquote class="mt-5 font-jost text-xl md:text-2xl tracking-wide leading-relaxed">Took my daughter for her first check-up — the team was so patient with her. Easy parking nearby too.</blockquote>
+        <figcaption class="mt-5 text-[11px] uppercase tracking-[0.3em] text-stone">Priya S.</figcaption>
+      </figure>
+      
+    </div>
+  </section>
+  
+
+  <!-- ========== 7. Location & hours ========== -->
+  <section id="location" class="border-t border-umber/10">
+    <div class="max-w-6xl mx-auto px-5 py-28 grid md:grid-cols-2 gap-14 items-start" data-aos="fade-up">
+      <iframe src="https://www.google.com/maps?q=25.3266,55.3853&output=embed"
+              class="w-full aspect-video border border-umber/10"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Map to Al Noor Dental Clinic"></iframe>
+      <div>
+        <p class="text-[11px] uppercase tracking-[0.4em] text-mauve">Visit</p>
+        <h2 class="mt-6 font-jost font-light text-3xl md:text-4xl tracking-[0.06em]">The studio</h2>
+        <p class="mt-6 text-stone text-sm leading-relaxed">Office 204, Al Majaz Tower, Corniche Street, Al Majaz 2, Sharjah, UAE</p>
+        
+        <ul class="mt-8 divide-y divide-umber/10 text-sm">
+          
+          <li class="flex justify-between py-3">
+            <span class="text-stone">Saturday – Thursday</span>
+            <span>9:00 AM – 9:00 PM</span>
+          </li>
+          
+          <li class="flex justify-between py-3">
+            <span class="text-stone">Friday</span>
+            <span>2:00 PM – 9:00 PM</span>
+          </li>
+          
+        </ul>
+        
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="https://wa.me/97165551234?text=Hi%20Al%20Noor%20Dental%20Clinic%2C%20I%27d%20like%20to%20book"
+             class="inline-flex items-center px-8 py-3.5 text-xs uppercase tracking-[0.2em] bg-umber text-porcelain hover:bg-umber/85 transition">
+            Book on WhatsApp
+          </a>
+          <a href="tel:+971 6 555 1234"
+             class="inline-flex items-center px-8 py-3.5 text-xs uppercase tracking-[0.2em] border border-umber/30 hover:border-mauve hover:text-mauve transition">
+            +971 6 555 1234
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 8. Footer ========== -->
+  <footer class="bg-umber text-porcelain">
+    <div class="max-w-6xl mx-auto px-5 py-14 text-center">
+      <p class="font-jost text-lg uppercase tracking-[0.3em]">Al Noor Dental Clinic</p>
+      <div class="mt-5 text-sm text-porcelain/60 space-y-1">
+        <p>Office 204, Al Majaz Tower, Corniche Street, Al Majaz 2, Sharjah, UAE</p>
+        <p>Al Majaz, Sharjah</p>
+        <p><a href="tel:+971 6 555 1234" class="hover:text-porcelain transition">+971 6 555 1234</a></p>
+      </div>
+      <p class="mt-9 text-[10px] uppercase tracking-[0.25em] text-porcelain/40">© Al Noor Dental Clinic · Al Majaz, Sharjah</p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true, duration: 600, easing: "ease-out" });
+</script>
+</body>
+</html>
